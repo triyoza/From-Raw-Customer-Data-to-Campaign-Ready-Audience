@@ -1,0 +1,9 @@
+metric,value
+raw_rows,1208
+revenue_eligible_rows,458
+rows_after_merge,458
+unmatched_customer_ids,14
+final_rows,302
+final_unique_msisdn,294
+duplicate_final_rows_by_msisdn,16
+rows_missing_required_output_values,0
